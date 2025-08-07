@@ -1,0 +1,7 @@
+name: SuperGear
+version: ${project.version}
+author: NairelPrandini
+depend: [Slimefun]
+
+api-version: 1.21
+main: io.github.nairelprandini.supergear.SuperGear
